@@ -1,12 +1,12 @@
 # NAME: Austin-PrivateRules
 # AUTHOR: AustinL1N
 # REPO: https://github.com/AustinL1N/AustinLIN-ProxyRules
-# UPDATED: 2026-12-27 02:43:02
+# UPDATED: 2026-12-28 19:17:59
 # HOST: 1
 # HOST-KEYWORD: 17
-# HOST-SUFFIX: 43
+# HOST-SUFFIX: 44
 # IP-CIDR: 2
-# TOTAL: 63
+# TOTAL: 64
 
 HOST-SUFFIX,valorant-api.com,外网
 HOST-SUFFIX,riotesports.com,外网
@@ -41,6 +41,7 @@ HOST-SUFFIX,saily.com,外网
 HOST-SUFFIX,dctdp.com,外网
 HOST-SUFFIX,app.yue.to,外网
 HOST-SUFFIX,ddgksf2013.top,外网
+HOST-SUFFIX,jsdelivr.net,外网
 
 # 直连
 HOST-SUFFIX,wise.com,direct
